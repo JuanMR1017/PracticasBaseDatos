@@ -1,0 +1,6 @@
+C:\Users\monsa\Desktop\Programacio de software\PracticasBaseDatos\libCnxBD\bin\Debug\libCnxBD.dll
+C:\Users\monsa\Desktop\Programacio de software\PracticasBaseDatos\libCnxBD\bin\Debug\libCnxBD.pdb
+C:\Users\monsa\Desktop\Programacio de software\PracticasBaseDatos\libCnxBD\obj\Debug\libCnxBD.csproj.AssemblyReference.cache
+C:\Users\monsa\Desktop\Programacio de software\PracticasBaseDatos\libCnxBD\obj\Debug\libCnxBD.csproj.CoreCompileInputs.cache
+C:\Users\monsa\Desktop\Programacio de software\PracticasBaseDatos\libCnxBD\obj\Debug\libCnxBD.dll
+C:\Users\monsa\Desktop\Programacio de software\PracticasBaseDatos\libCnxBD\obj\Debug\libCnxBD.pdb
